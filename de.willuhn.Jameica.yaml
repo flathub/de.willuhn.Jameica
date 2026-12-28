@@ -35,8 +35,8 @@ modules:
       - install -Dm644 -t /app/share/applications de.willuhn.Jameica.desktop
     sources:
       - type: archive
-        url: https://willuhn.de/products/jameica/releases/current/jameica/jameica-linux64-2.12.0.zip
-        sha256: d5abbd1f8ce4c799e50669e6f4cb7deebf7af3343891e24ff36377ac4ea4192a
+        url: https://willuhn.de/products/jameica/releases/current/jameica/jameica-linux64-2.14.0.zip
+        sha256: 640a1d389de722fc7c4ce9f3982dd9d329d894b056f9f414f6e8ab852d35b152
         dest: jameica
         only-arches: [x86_64]
         x-checker-data:
